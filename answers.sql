@@ -1,0 +1,2 @@
+CREATE DATABASE schoolDB;
+DROP DATABASE schoolDB;
